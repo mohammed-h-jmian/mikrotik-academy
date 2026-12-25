@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>mjmian | أكاديمية مايكروتيك</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="تعلّم الشبكات وMikroTik بالعربي من الصفر داخل عالم ثلاثي الأبعاد: دروس قصيرة، ومختبرات، واختبارات، وأسئلة مقابلات.">
+<meta name="author" content="M.H.Jmian">
+<link rel="canonical" href="https://mohammed-h-jmian.github.io/mikrotik-academy/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="mjmian | أكاديمية مايكروتيك">
+<meta property="og:description" content="تعلّم الشبكات وMikroTik بالعربي من الصفر: دروس قصيرة، ومختبرات، واختبارات، وشرح لكل نوافذ WinBox.">
+<meta property="og:url" content="https://mohammed-h-jmian.github.io/mikrotik-academy/">
+<meta property="og:image" content="https://mohammed-h-jmian.github.io/mikrotik-academy/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<script>try{const t=JSON.parse(localStorage.mtk1||'{}').theme;if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/" aria-label="mjmian، أكاديمية مايكروتيك"><span dir="ltr">&lt;mjmian /&gt;</span><small>أكاديمية مايكروتيك</small></a>
+  <nav id="nav" aria-label="القائمة الرئيسية">
+    <a href="#/">الرحلة</a>
+    <a href="#/devices">الأجهزة</a>
+    <a href="#/winbox" dir="ltr">WinBox</a>
+    <a href="#/glossary">القاموس</a>
+    <a href="#/practice">تدرّب</a>
+  </nav>
+  <button type="button" data-action="search">بحث</button>
+  <button type="button" data-action="theme" id="themeButton" aria-label="تبديل الليل والنهار">نهار</button>
+</header>
+
+<main id="main" tabindex="-1"><p class="loading">جارٍ تحميل الدروس…</p></main>
+
+<footer class="footer">
+  <p>المحتوى مبني على RouterOS v7. موقع تعليمي مستقل، وMikroTik وUbiquiti وLiteBeam علامات تجارية لأصحابها.</p>
+  <p><a href="https://help.mikrotik.com/docs/" target="_blank" rel="noopener">توثيق MikroTik</a><a href="https://mikrotik.com/download" target="_blank" rel="noopener">تنزيل RouterOS وWinBox</a><a href="#/progress">تقدّمي</a></p>
+  <p class="copyright"><span class="ltr">//</span> © 2026 <a href="https://mohammed-h-jmian.github.io/" target="_blank" rel="noopener" dir="ltr">M.H.Jmian</a>. جميع الحقوق محفوظة.</p>
+</footer>
+
+<dialog id="search" aria-label="بحث">
+  <form method="dialog"><input type="search" data-input="search" placeholder="ابحث عن كلمة أو موضوع، مثل: VLAN" aria-label="كلمة البحث" autocomplete="off"><button>إغلاق</button></form>
+  <div id="searchResults"></div>
+</dialog>
+<div id="tip" role="dialog" aria-label="معنى الكلمة" hidden>
+  <div id="tipBody"></div>
+  <div class="actions"><button type="button" data-action="close-tip">فهمت</button><a href="#/glossary">كل القاموس</a></div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>الموقع يحتاج JavaScript حتى يعمل.</noscript>
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
